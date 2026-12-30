@@ -1,4 +1,4 @@
-[
+
   {
     "family": "Blacks & Grays",
     "name": "Black",
@@ -47,7 +47,7 @@
   {
     "family": "Blacks & Grays",
     "name": "Silver Metallic",
-    "code": "VERIFY CODE"
+    "code": "ZARI"
   },
   {
     "family": "Blacks & Grays",
@@ -155,8 +155,8 @@
     "code": "M29"
   },
   {
-    "family": "Browns & Tans",
-    "name": "Champagne",
+    "family": "Yellows & Golds",
+    "name": "Water Gold Sari",
     "code": "M100"
   },
   {
@@ -297,7 +297,7 @@
   {
     "family": "Neutrals & Whites",
     "name": "Off White",
-    "code": "V14"
+    "code": "V24"
   },
   {
     "family": "Neutrals & Whites",
@@ -893,5 +893,15 @@
     "family": "Pinks & Corals",
     "name": "Dusty Rose",
     "code": "V240"
+  },
+  {
+    "family": "Reds",
+    "name": "Burgundy",
+    "code": "M17"
+  },
+  {
+    "family": "Purples",
+    "name": "Aubergine",
+    "code": "M25"
   }
 ]
