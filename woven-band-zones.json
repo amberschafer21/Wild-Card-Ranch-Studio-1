@@ -1,0 +1,549 @@
+{
+  "zones": [
+    {
+      "zone": "1",
+      "source_class": "cls-77",
+      "pieces": 2
+    },
+    {
+      "zone": "2",
+      "source_class": "cls-94",
+      "pieces": 55
+    },
+    {
+      "zone": "3",
+      "source_class": "cls-107",
+      "pieces": 28
+    },
+    {
+      "zone": "4",
+      "source_class": "cls-11",
+      "pieces": 2
+    },
+    {
+      "zone": "5",
+      "source_class": "cls-43",
+      "pieces": 16
+    },
+    {
+      "zone": "6",
+      "source_class": "cls-97",
+      "pieces": 15
+    },
+    {
+      "zone": "7",
+      "source_class": "cls-41",
+      "pieces": 10
+    },
+    {
+      "zone": "8",
+      "source_class": "cls-12",
+      "pieces": 91
+    },
+    {
+      "zone": "9",
+      "source_class": "cls-31",
+      "pieces": 20
+    },
+    {
+      "zone": "10",
+      "source_class": "cls-88",
+      "pieces": 16
+    },
+    {
+      "zone": "11",
+      "source_class": "cls-25",
+      "pieces": 7
+    },
+    {
+      "zone": "12",
+      "source_class": "cls-52",
+      "pieces": 6
+    },
+    {
+      "zone": "13",
+      "source_class": "cls-96",
+      "pieces": 14
+    },
+    {
+      "zone": "14",
+      "source_class": "cls-19",
+      "pieces": 48
+    },
+    {
+      "zone": "15",
+      "source_class": "cls-4",
+      "pieces": 29
+    },
+    {
+      "zone": "16",
+      "source_class": "cls-79",
+      "pieces": 21
+    },
+    {
+      "zone": "17",
+      "source_class": "cls-33",
+      "pieces": 22
+    },
+    {
+      "zone": "18",
+      "source_class": "cls-21",
+      "pieces": 25
+    },
+    {
+      "zone": "19",
+      "source_class": "cls-40",
+      "pieces": 5
+    },
+    {
+      "zone": "20",
+      "source_class": "cls-69",
+      "pieces": 1
+    },
+    {
+      "zone": "21",
+      "source_class": "cls-29",
+      "pieces": 5
+    },
+    {
+      "zone": "22",
+      "source_class": "cls-74",
+      "pieces": 5
+    },
+    {
+      "zone": "23",
+      "source_class": "cls-36",
+      "pieces": 6
+    },
+    {
+      "zone": "24",
+      "source_class": "cls-24",
+      "pieces": 20
+    },
+    {
+      "zone": "25",
+      "source_class": "cls-37",
+      "pieces": 8
+    },
+    {
+      "zone": "26",
+      "source_class": "cls-3",
+      "pieces": 28
+    },
+    {
+      "zone": "27",
+      "source_class": "cls-80",
+      "pieces": 8
+    },
+    {
+      "zone": "28",
+      "source_class": "cls-60",
+      "pieces": 1
+    },
+    {
+      "zone": "29",
+      "source_class": "cls-32",
+      "pieces": 10
+    },
+    {
+      "zone": "30",
+      "source_class": "cls-76",
+      "pieces": 25
+    },
+    {
+      "zone": "31",
+      "source_class": "cls-9",
+      "pieces": 16
+    },
+    {
+      "zone": "32",
+      "source_class": "cls-20",
+      "pieces": 15
+    },
+    {
+      "zone": "33",
+      "source_class": "cls-62",
+      "pieces": 7
+    },
+    {
+      "zone": "34",
+      "source_class": "cls-103",
+      "pieces": 43
+    },
+    {
+      "zone": "35",
+      "source_class": "cls-105",
+      "pieces": 51
+    },
+    {
+      "zone": "36",
+      "source_class": "cls-65",
+      "pieces": 2
+    },
+    {
+      "zone": "37",
+      "source_class": "cls-49",
+      "pieces": 12
+    },
+    {
+      "zone": "38",
+      "source_class": "cls-68",
+      "pieces": 35
+    },
+    {
+      "zone": "39",
+      "source_class": "cls-59",
+      "pieces": 54
+    },
+    {
+      "zone": "40",
+      "source_class": "cls-93",
+      "pieces": 22
+    },
+    {
+      "zone": "41",
+      "source_class": "cls-95",
+      "pieces": 3
+    },
+    {
+      "zone": "42",
+      "source_class": "cls-106",
+      "pieces": 12
+    },
+    {
+      "zone": "43",
+      "source_class": "cls-50",
+      "pieces": 10
+    },
+    {
+      "zone": "44",
+      "source_class": "cls-104",
+      "pieces": 6
+    },
+    {
+      "zone": "45",
+      "source_class": "cls-55",
+      "pieces": 9
+    },
+    {
+      "zone": "46",
+      "source_class": "cls-87",
+      "pieces": 1
+    },
+    {
+      "zone": "47",
+      "source_class": "cls-26",
+      "pieces": 9
+    },
+    {
+      "zone": "48",
+      "source_class": "cls-53",
+      "pieces": 17
+    },
+    {
+      "zone": "49",
+      "source_class": "cls-82",
+      "pieces": 10
+    },
+    {
+      "zone": "50",
+      "source_class": "cls-7",
+      "pieces": 22
+    },
+    {
+      "zone": "51",
+      "source_class": "cls-15",
+      "pieces": 11
+    },
+    {
+      "zone": "52",
+      "source_class": "cls-71",
+      "pieces": 2
+    },
+    {
+      "zone": "53",
+      "source_class": "cls-34",
+      "pieces": 6
+    },
+    {
+      "zone": "54",
+      "source_class": "cls-38",
+      "pieces": 14
+    },
+    {
+      "zone": "55",
+      "source_class": "cls-85",
+      "pieces": 13
+    },
+    {
+      "zone": "56",
+      "source_class": "cls-44",
+      "pieces": 19
+    },
+    {
+      "zone": "57",
+      "source_class": "cls-22",
+      "pieces": 1
+    },
+    {
+      "zone": "58",
+      "source_class": "cls-63",
+      "pieces": 27
+    },
+    {
+      "zone": "59",
+      "source_class": "cls-2",
+      "pieces": 3
+    },
+    {
+      "zone": "60",
+      "source_class": "cls-42",
+      "pieces": 16
+    },
+    {
+      "zone": "61",
+      "source_class": "cls-45",
+      "pieces": 5
+    },
+    {
+      "zone": "62",
+      "source_class": "cls-75",
+      "pieces": 4
+    },
+    {
+      "zone": "63",
+      "source_class": "cls-46",
+      "pieces": 11
+    },
+    {
+      "zone": "64",
+      "source_class": "cls-86",
+      "pieces": 21
+    },
+    {
+      "zone": "65",
+      "source_class": "cls-56",
+      "pieces": 15
+    },
+    {
+      "zone": "66",
+      "source_class": "cls-47",
+      "pieces": 9
+    },
+    {
+      "zone": "67",
+      "source_class": "cls-78",
+      "pieces": 8
+    },
+    {
+      "zone": "68",
+      "source_class": "cls-6",
+      "pieces": 3
+    },
+    {
+      "zone": "69",
+      "source_class": "cls-91",
+      "pieces": 19
+    },
+    {
+      "zone": "70",
+      "source_class": "cls-98",
+      "pieces": 12
+    },
+    {
+      "zone": "71",
+      "source_class": "cls-10",
+      "pieces": 6
+    },
+    {
+      "zone": "72",
+      "source_class": "cls-28",
+      "pieces": 2
+    },
+    {
+      "zone": "73",
+      "source_class": "cls-81",
+      "pieces": 2
+    },
+    {
+      "zone": "74",
+      "source_class": "cls-35",
+      "pieces": 5
+    },
+    {
+      "zone": "75",
+      "source_class": "cls-70",
+      "pieces": 12
+    },
+    {
+      "zone": "76",
+      "source_class": "cls-23",
+      "pieces": 4
+    },
+    {
+      "zone": "77",
+      "source_class": "cls-100",
+      "pieces": 8
+    },
+    {
+      "zone": "78",
+      "source_class": "cls-13",
+      "pieces": 5
+    },
+    {
+      "zone": "79",
+      "source_class": "cls-14",
+      "pieces": 4
+    },
+    {
+      "zone": "80",
+      "source_class": "cls-5",
+      "pieces": 1
+    },
+    {
+      "zone": "81",
+      "source_class": "cls-66",
+      "pieces": 1
+    },
+    {
+      "zone": "82",
+      "source_class": "cls-108",
+      "pieces": 9
+    },
+    {
+      "zone": "83",
+      "source_class": "cls-102",
+      "pieces": 1
+    },
+    {
+      "zone": "84",
+      "source_class": "cls-83",
+      "pieces": 4
+    },
+    {
+      "zone": "85",
+      "source_class": "cls-18",
+      "pieces": 4
+    },
+    {
+      "zone": "86",
+      "source_class": "cls-99",
+      "pieces": 1
+    },
+    {
+      "zone": "87",
+      "source_class": "cls-72",
+      "pieces": 1
+    },
+    {
+      "zone": "88",
+      "source_class": "cls-101",
+      "pieces": 4
+    },
+    {
+      "zone": "89",
+      "source_class": "cls-73",
+      "pieces": 1
+    },
+    {
+      "zone": "90",
+      "source_class": "cls-57",
+      "pieces": 5
+    },
+    {
+      "zone": "91",
+      "source_class": "cls-16",
+      "pieces": 2
+    },
+    {
+      "zone": "92",
+      "source_class": "cls-92",
+      "pieces": 2
+    },
+    {
+      "zone": "93",
+      "source_class": "cls-51",
+      "pieces": 1
+    },
+    {
+      "zone": "94",
+      "source_class": "cls-1",
+      "pieces": 1
+    },
+    {
+      "zone": "95",
+      "source_class": "cls-89",
+      "pieces": 2
+    },
+    {
+      "zone": "96",
+      "source_class": "cls-17",
+      "pieces": 2
+    },
+    {
+      "zone": "97",
+      "source_class": "cls-90",
+      "pieces": 1
+    },
+    {
+      "zone": "98",
+      "source_class": "cls-64",
+      "pieces": 2
+    },
+    {
+      "zone": "99",
+      "source_class": "cls-48",
+      "pieces": 4
+    },
+    {
+      "zone": "100",
+      "source_class": "cls-54",
+      "pieces": 3
+    },
+    {
+      "zone": "101",
+      "source_class": "cls-84",
+      "pieces": 1
+    },
+    {
+      "zone": "102",
+      "source_class": "cls-67",
+      "pieces": 1
+    },
+    {
+      "zone": "103",
+      "source_class": "cls-61",
+      "pieces": 2
+    },
+    {
+      "zone": "104",
+      "source_class": "cls-30",
+      "pieces": 1
+    },
+    {
+      "zone": "105",
+      "source_class": "cls-8",
+      "pieces": 1
+    },
+    {
+      "zone": "106",
+      "source_class": "cls-39",
+      "pieces": 2
+    },
+    {
+      "zone": "107",
+      "source_class": "cls-58",
+      "pieces": 1
+    },
+    {
+      "zone": "108",
+      "source_class": "cls-27",
+      "pieces": 1
+    },
+    {
+      "zone": "109",
+      "source_class": "cls-109",
+      "pieces": 1
+    }
+  ]
+}
