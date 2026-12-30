@@ -1,0 +1,1248 @@
+[
+  {
+    "family": "Blacks & Grays",
+    "name": "Black",
+    "code": "M2 / V15",
+    "hex": "#000000",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Metallic Black",
+    "code": "VERIFY CODE",
+    "hex": "#1c1d1f",
+    "metallic": true
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Charcoal",
+    "code": "M70",
+    "hex": "#515153",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Dark Grey",
+    "code": "V243",
+    "hex": "#6a6a6c",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Grey",
+    "code": "M3",
+    "hex": "#888888",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Ash",
+    "code": "M71",
+    "hex": "#8a8e87",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Neutral Grey",
+    "code": "V207",
+    "hex": "#abacab",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Silver Rose",
+    "code": "M74",
+    "hex": "#c8c7c9",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Starlight",
+    "code": "M72",
+    "hex": "#e2e2d7",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Silver Metallic",
+    "code": "ZARI",
+    "hex": "#909090",
+    "metallic": true
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Shiny Silver",
+    "code": "M94",
+    "hex": "#bfc2c4",
+    "metallic": false
+  },
+  {
+    "family": "Blacks & Grays",
+    "name": "Seal",
+    "code": "V27",
+    "hex": "#434e5a",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Coffee",
+    "code": "M91",
+    "hex": "#42261b",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Columbian Brew",
+    "code": "V40",
+    "hex": "#4d2c1f",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Espresso",
+    "code": "M54",
+    "hex": "#593324",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Mocha",
+    "code": "V238",
+    "hex": "#6e3129",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Metallic Brown",
+    "code": "VERIFY CODE",
+    "hex": "#3c271f",
+    "metallic": true
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Chestnut Brown",
+    "code": "M49",
+    "hex": "#563c2d",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Chocolate Brown",
+    "code": "M5",
+    "hex": "#754330",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Bronze",
+    "code": "M96",
+    "hex": "#6d5735",
+    "metallic": true
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Rusty Brown",
+    "code": "V226",
+    "hex": "#a14d10",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Rust",
+    "code": "M4",
+    "hex": "#b35612",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Buckskin",
+    "code": "M79",
+    "hex": "#835f3a",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Mud",
+    "code": "V113",
+    "hex": "#9d6f4c",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Indian Tan",
+    "code": "M61",
+    "hex": "#b49165",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Raw Umber",
+    "code": "M76",
+    "hex": "#796654",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Fawn",
+    "code": "M53",
+    "hex": "#9d8675",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Taupe",
+    "code": "M30",
+    "hex": "#a3a07f",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Sheep Skin",
+    "code": "M60",
+    "hex": "#c1b59b",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Lark",
+    "code": "M78",
+    "hex": "#c6bf7e",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Seductive Honey",
+    "code": "M29",
+    "hex": "#e0c58b",
+    "metallic": false
+  },
+  {
+    "family": "Browns & Tans",
+    "name": "Champagne",
+    "code": "M100",
+    "hex": "#d8c59a",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Daffodil",
+    "code": "V50",
+    "hex": "#fdf6a4",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Pansy",
+    "code": "V94",
+    "hex": "#fcef91",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Buttercup",
+    "code": "M81",
+    "hex": "#eeed70",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Banana",
+    "code": "V202",
+    "hex": "#fae172",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Egg Yellow",
+    "code": "V28",
+    "hex": "#efcf45",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Yellow",
+    "code": "M24",
+    "hex": "#c3a83c",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Caramel",
+    "code": "M6",
+    "hex": "#dfba4e",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Gold",
+    "code": "M10",
+    "hex": "#ddac3d",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Shiny Dark Gold",
+    "code": "M93",
+    "hex": "#80652c",
+    "metallic": false
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Metallic Gold",
+    "code": "VERIFY CODE",
+    "hex": "#9b8d50",
+    "metallic": true
+  },
+  {
+    "family": "Yellows & Golds",
+    "name": "Neon Yellow",
+    "code": "V216",
+    "hex": "#f7ff00",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Orange",
+    "code": "M23",
+    "hex": "#ee7f4d",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Tangerine",
+    "code": "M62",
+    "hex": "#dd6a39",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Tawny",
+    "code": "V70",
+    "hex": "#a4662e",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Copper",
+    "code": "M9",
+    "hex": "#9d4931",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Burnt Orange",
+    "code": "V219",
+    "hex": "#a0411b",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Tobasco",
+    "code": "M77",
+    "hex": "#b52b20",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Copper Metallic",
+    "code": "VERIFY CODE",
+    "hex": "#a35848",
+    "metallic": true
+  },
+  {
+    "family": "Oranges",
+    "name": "Neon Orange",
+    "code": "V228",
+    "hex": "#ec672b",
+    "metallic": false
+  },
+  {
+    "family": "Oranges",
+    "name": "Traffic Cone",
+    "code": "V58",
+    "hex": "#ea8833",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Sand",
+    "code": "M8",
+    "hex": "#e5d5b7",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Warm Taupe",
+    "code": "V120",
+    "hex": "#d2c4b2",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Bone",
+    "code": "V121",
+    "hex": "#b09f7d",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Ivory",
+    "code": "M80",
+    "hex": "#d8d6c1",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Linen",
+    "code": "V61",
+    "hex": "#f8f5e1",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Warm White",
+    "code": "V21",
+    "hex": "#e6e6e1",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Cream",
+    "code": "M1",
+    "hex": "#f2efe5",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "Off White",
+    "code": "V24",
+    "hex": "#e3e3e3",
+    "metallic": false
+  },
+  {
+    "family": "Neutrals & Whites",
+    "name": "White",
+    "code": "V14",
+    "hex": "#ffffff",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Tomato Red",
+    "code": "V206",
+    "hex": "#d3362c",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Ruby",
+    "code": "V101",
+    "hex": "#bb291a",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Real Red",
+    "code": "V211",
+    "hex": "#bf2820",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Show Red",
+    "code": "M18",
+    "hex": "#9b241f",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Cherry Red",
+    "code": "V17",
+    "hex": "#a62119",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Brick",
+    "code": "V69",
+    "hex": "#992c16",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Red Earth",
+    "code": "M51",
+    "hex": "#7d1d1c",
+    "metallic": false
+  },
+  {
+    "family": "Reds",
+    "name": "Tibetan Red",
+    "code": "M83",
+    "hex": "#72140b",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Sweet Pink",
+    "code": "M46",
+    "hex": "#f6c8cd",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Peach Ice",
+    "code": "M7",
+    "hex": "#ebbaa8",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Peach",
+    "code": "V20",
+    "hex": "#f2a78d",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Rose Gold",
+    "code": "M95",
+    "hex": "#9b625b",
+    "metallic": true
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Blush",
+    "code": "V63",
+    "hex": "#f8d2d6",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Peony",
+    "code": "V62",
+    "hex": "#f7cfdf",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Bubble Gum",
+    "code": "V222",
+    "hex": "#f3b3da",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Sachet Pink",
+    "code": "M84",
+    "hex": "#f3b2d2",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Pink Carnation",
+    "code": "M87",
+    "hex": "#d497c6",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Crape Myrtle",
+    "code": "V161",
+    "hex": "#d67ac3",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Sunkist Coral",
+    "code": "V64",
+    "hex": "#f096a5",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Georgia Peach",
+    "code": "V92",
+    "hex": "#ee83a1",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Australian Coral",
+    "code": "V215",
+    "hex": "#ff465b",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Punch",
+    "code": "V52",
+    "hex": "#ef7d93",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Coral",
+    "code": "M26",
+    "hex": "#e15f6b",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Neon Pink",
+    "code": "V194",
+    "hex": "#eb568c",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Watermelon",
+    "code": "V203",
+    "hex": "#db3b70",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Hot Pink",
+    "code": "V198",
+    "hex": "#ea33a0",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Flamingo",
+    "code": "V224",
+    "hex": "#cb2b85",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Magenta",
+    "code": "V166",
+    "hex": "#b62677",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Fandango Pink",
+    "code": "M64",
+    "hex": "#d24f97",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Fuchsia",
+    "code": "M19",
+    "hex": "#a53b74",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Pirate",
+    "code": "V137",
+    "hex": "#b22487",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Raspberry",
+    "code": "M59",
+    "hex": "#952a5c",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Lavender Lace",
+    "code": "V239",
+    "hex": "#e2d8e5",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Lavender Ice",
+    "code": "M36",
+    "hex": "#d9bde1",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Wisteria",
+    "code": "V84",
+    "hex": "#e3cae9",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Eve Lilac",
+    "code": "M48",
+    "hex": "#c3afc7",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Orchid",
+    "code": "M73",
+    "hex": "#ab84b5",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Cadet",
+    "code": "M75",
+    "hex": "#6163a4",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Iris",
+    "code": "V105",
+    "hex": "#c384d3",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Amethyst",
+    "code": "V172",
+    "hex": "#bd6fcf",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Grape Juice",
+    "code": "M92",
+    "hex": "#753665",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Medium Purple",
+    "code": "V60",
+    "hex": "#896ccf",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Soft Purple",
+    "code": "M20",
+    "hex": "#6637a1",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Metallic Purple",
+    "code": "M99",
+    "hex": "#553781",
+    "metallic": true
+  },
+  {
+    "family": "Purples",
+    "name": "Regal Purple",
+    "code": "V191",
+    "hex": "#411578",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Royal Lilac",
+    "code": "M82",
+    "hex": "#432965",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Show Purple",
+    "code": "M21",
+    "hex": "#3b1d8c",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "True Purple",
+    "code": "V103",
+    "hex": "#560c92",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Blackberry",
+    "code": "V213",
+    "hex": "#2a1259",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Plum",
+    "code": "V200",
+    "hex": "#8c3589",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Tyrian Purple",
+    "code": "V200",
+    "hex": "#6c164c",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Cabernet",
+    "code": "V29",
+    "hex": "#71276e",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Merlot",
+    "code": "V99",
+    "hex": "#4e111f",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Sangria",
+    "code": "V16",
+    "hex": "#651c2e",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Malbec",
+    "code": "V245",
+    "hex": "#5c1423",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Mauve Rose",
+    "code": "V47",
+    "hex": "#8f5654",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Indigo",
+    "code": "M38",
+    "hex": "#34346f",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Abyss",
+    "code": "V213",
+    "hex": "#102b3e",
+    "metallic": false
+  },
+  {
+    "family": "Purples",
+    "name": "Midnight",
+    "code": "V18",
+    "hex": "#10172c",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Laurel Green",
+    "code": "M58",
+    "hex": "#e4fef4",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Mint Green",
+    "code": "M37",
+    "hex": "#daede5",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Seafoam",
+    "code": "M27",
+    "hex": "#e4f2ec",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Plume",
+    "code": "M67",
+    "hex": "#d8e9f4",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Aqua",
+    "code": "M63",
+    "hex": "#c2e3d9",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Romantic Blue",
+    "code": "M31",
+    "hex": "#e6f1f3",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Crystal Ice Blue",
+    "code": "M33",
+    "hex": "#c7e1fa",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Forget Me Not",
+    "code": "M88",
+    "hex": "#c4d3e2",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Niagara",
+    "code": "M89",
+    "hex": "#93b7d0",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Periwinkle",
+    "code": "M52",
+    "hex": "#7d95d3",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Carolina",
+    "code": "V53",
+    "hex": "#91aef7",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Tiffany",
+    "code": "V86",
+    "hex": "#a0edf6",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Cyan",
+    "code": "V218",
+    "hex": "#83e3ee",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Sky Blue",
+    "code": "V83",
+    "hex": "#a5d9fb",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Aquamarine",
+    "code": "V225",
+    "hex": "#81e3c3",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Seaglass",
+    "code": "V205",
+    "hex": "#71d5b3",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Soft Turquoise",
+    "code": "M13",
+    "hex": "#8ac3d1",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Lagoon",
+    "code": "V107",
+    "hex": "#43968a",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Teal",
+    "code": "M12",
+    "hex": "#37716b",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Show Turquoise",
+    "code": "M14",
+    "hex": "#3b86a4",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Peacock",
+    "code": "V209",
+    "hex": "#1e4640",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Prussian",
+    "code": "V12",
+    "hex": "#142a37",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Metallic Blue",
+    "code": "M101",
+    "hex": "#677674",
+    "metallic": true
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Star Blue",
+    "code": "V26",
+    "hex": "#5a87a8",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Cornflower",
+    "code": "V230",
+    "hex": "#669bef",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Malibu Blue",
+    "code": "M66",
+    "hex": "#195390",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Ocean Blue",
+    "code": "M28",
+    "hex": "#295990",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Slate Blue",
+    "code": "M47",
+    "hex": "#325977",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Aegean",
+    "code": "V183",
+    "hex": "#325088",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Kimes Jeans",
+    "code": "V242",
+    "hex": "#2d4275",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Cobalt",
+    "code": "V19",
+    "hex": "#2231e7",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Royal Blue",
+    "code": "M15",
+    "hex": "#151699",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Blueberry",
+    "code": "V100",
+    "hex": "#030590",
+    "metallic": false
+  },
+  {
+    "family": "Blues & Turquoises",
+    "name": "Navy Blue",
+    "code": "M16",
+    "hex": "#130a57",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Key Lime Ice",
+    "code": "M34",
+    "hex": "#d1eba5",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Pistachio",
+    "code": "M68",
+    "hex": "#c2d192",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Granny Smith",
+    "code": "V234",
+    "hex": "#cee882",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Lime Blast",
+    "code": "M85",
+    "hex": "#aedb72",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Lime",
+    "code": "M22",
+    "hex": "#8fbf48",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Pea Green",
+    "code": "V56",
+    "hex": "#85a651",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Tea Green",
+    "code": "V90",
+    "hex": "#9ace6f",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Green Goddess",
+    "code": "V214",
+    "hex": "#7bc089",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Green Grass",
+    "code": "V192",
+    "hex": "#459846",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Shamrock",
+    "code": "V231",
+    "hex": "#5eb351",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Kelly Green",
+    "code": "M32",
+    "hex": "#4c9256",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Clover",
+    "code": "V189",
+    "hex": "#2a5f32",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Manzanilla",
+    "code": "V23",
+    "hex": "#4c5c33",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Light Olive",
+    "code": "V241",
+    "hex": "#6e814f",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Dark Olive",
+    "code": "M86",
+    "hex": "#32401c",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Sage Green",
+    "code": "M55",
+    "hex": "#657b54",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Hunter Green",
+    "code": "M11",
+    "hex": "#223019",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Forrest Green",
+    "code": "M65",
+    "hex": "#1a3826",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Mallard",
+    "code": "V59",
+    "hex": "#193538",
+    "metallic": false
+  },
+  {
+    "family": "Greens",
+    "name": "Seaweed",
+    "code": "V32",
+    "hex": "#1a3826",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Garnet Rose",
+    "code": "M56",
+    "hex": "#9b4258",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Rouge",
+    "code": "V76",
+    "hex": "#7e234d",
+    "metallic": false
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Metallic Pink",
+    "code": "M98",
+    "hex": "#88325b",
+    "metallic": true
+  },
+  {
+    "family": "Pinks & Corals",
+    "name": "Dusty Rose",
+    "code": "V240",
+    "hex": "#be6278",
+    "metallic": false
+  }
+]

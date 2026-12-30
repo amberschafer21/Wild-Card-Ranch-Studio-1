@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wild Card Show Pads | Custom Design Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><h1>WILD CARD SHOW PADS</h1><p>CUSTOM DESIGN STUDIO</p></div><div style="font-size:11px;color:#d8cfc6">EDITABLE VECTOR DESIGNS</div></header>
+<main>
+<section class="panel">
+<h2 id="designHeading">Ranch 1 pad preview</h2>
+<label class="design-label" for="designSelect">Choose a pad design</label>
+<select id="designSelect"><option value="ranch1">Ranch 1</option><option value="woven">Woven Band Design · 34 × 42 reference</option></select>
+<div id="padWrap"><div id="pad"></div></div>
+<div class="tools"><button id="apply">Apply selected color</button><button id="undo">Undo</button><button id="reset">Reset</button><button id="download">Download custom SVG</button></div>
+<div id="status">Loading Ranch 1 mapping…</div>
+<p class="note">Select a numbered zone or click a piece on the pad. Choose a supplier color and press Apply. Repeated pieces assigned to the same zone recolor together. Original vector geometry is retained.</p>
+</section>
+<aside class="panel side">
+<h2>Numbered sections</h2><div id="zones"></div>
+<div id="selectedZone">No section selected</div>
+<h2>Supplier color library</h2><select id="family"><option>Loading…</option></select><input id="search" placeholder="Search color name or supplier code">
+<div class="selected"><div id="chip"></div><div><strong id="cname">No color selected</strong><small id="ccode">Choose a supplier swatch</small></div></div>
+<div id="swatches"></div>
+<p class="note">Supplier names and codes are retained. Screen swatches are visual approximations; confirm final colors against physical supplier swatches.</p>
+</aside>
+</main><script src="app.js"></script></body></html>

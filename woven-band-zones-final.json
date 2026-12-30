@@ -1,0 +1,48 @@
+{
+  "design": "Woven Band Design \u00b7 34 \u00d7 42 reference",
+  "zone_count": 8,
+  "piece_count": 1253,
+  "mapping_note": "Repeated pieces with the same tonal role share one zone. This is a simplified first-pass grouping and should be visually reviewed before customer use.",
+  "zones": [
+    {
+      "zone": "1",
+      "label": "Deep black",
+      "pieces": 262
+    },
+    {
+      "zone": "2",
+      "label": "Near black",
+      "pieces": 27
+    },
+    {
+      "zone": "3",
+      "label": "Charcoal",
+      "pieces": 94
+    },
+    {
+      "zone": "4",
+      "label": "Dark grey",
+      "pieces": 56
+    },
+    {
+      "zone": "5",
+      "label": "Mid grey",
+      "pieces": 189
+    },
+    {
+      "zone": "6",
+      "label": "Light grey",
+      "pieces": 122
+    },
+    {
+      "zone": "7",
+      "label": "Silver",
+      "pieces": 222
+    },
+    {
+      "zone": "8",
+      "label": "White",
+      "pieces": 281
+    }
+  ]
+}
